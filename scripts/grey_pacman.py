@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn the ghost sprites inside assets/pacman.svg grey, keeping their shape and eyes.
+"""Turn the ghost sprites inside assets/pacman.svg white, with dark eyes.
 
 The ghosts are small PNGs embedded as base64; colour hex codes are handled by sed
 in the workflow. Needs Pillow.
@@ -19,13 +19,12 @@ def grey(m):
             if a == 0:
                 continue
             lum = 0.299 * r + 0.587 * g + 0.114 * b
-            if min(r, g, b) > 200:            # eyes stay white
-                px[x, y] = (255, 255, 255, a)
-            elif lum < 40:                    # pupils stay dark
+            if min(r, g, b) > 200:            # eye whites: dark grey
+                px[x, y] = (58, 58, 58, a)
+            elif lum < 40:                    # pupils: black
                 px[x, y] = (17, 17, 17, a)
-            else:                             # body: mid grey
-                v = int(110 + lum * 0.25)
-                px[x, y] = (v, v, v, a)
+            else:                             # body: bright white
+                px[x, y] = (255, 255, 255, a)
     buf = io.BytesIO(); im.save(buf, "PNG")
     return 'href="data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode() + '"'
 
