@@ -18,7 +18,7 @@
 
 <p align="justify">Most of what I build sits where security, distributed systems and machine learning overlap. <a href="https://github.com/RAZE0329/MistChain">MistChain</a> trains an IoT intrusion detector across fog nodes without sharing raw traffic, and writes every decision to a chain so anyone can check the server's work. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a> is a Hyperledger Fabric banking ledger, built one bone at a time.</p>
 
-<p align="justify">Lately I'm building Continuum, a curriculum platform for teachers, which has taught me that the hardest part of software is the person on the other side of the screen.</p>
+<p align="justify">Currently building Continuum: a curriculum engine that maps course outcomes to programme outcomes, with role-scoped access and an audit trail behind every change.</p>
 
 <p align="justify">My loop: sketch it → build it → attack it → fix it → write down why.</p>
 
@@ -59,6 +59,6 @@
 
 <h2 align="center">Philosophy</h2>
 
-<p align="center"><i>"Don't trust. Verify."</i></p>
+<p align="center"><i>"You're not chosen until you've done the work."</i></p>
 
 <!-- stats.svg, streak.svg and graph.svg are drawn by scripts/build_cards.py; pacman.svg by abozanona/pacman-contribution-graph. Both run daily in .github/workflows/profile-cards.yml. -->
