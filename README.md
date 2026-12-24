@@ -4,7 +4,7 @@
 
 <h2 align="center">Hi, I'm Anshul</h2>
 
-<p align="center"><b>Security · Distributed Systems · Machine Learning</b></p>
+<p align="center"><b>Blockchain · Decentralisation · Security · Distributed Systems · Machine Learning</b></p>
 
 <p align="center">
   <img src="assets/typing.svg" alt="Verifiable federated learning; ledgers anyone can audit; tools teachers want to open"/>
