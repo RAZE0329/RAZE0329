@@ -48,6 +48,8 @@ jobs:
             -e 's/#8b949e/#7a7a7a/Ig' -e 's/#ffffff/#5a5a5a/Ig' \
             -e 's/#ffd33d/#e6e6e6/Ig' -e 's/#f1c40f/#e6e6e6/Ig' -e 's/#ffff00/#e6e6e6/Ig' \
             assets/pacman.svg
+          # Pac-Man's own colours are written as names in his animation values
+          sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#e6e6e6\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/pacman.svg
 
       - name: Commit if changed
         run: |
