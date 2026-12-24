@@ -18,7 +18,7 @@
 
 <p align="justify">Most of what I build sits where security, distributed systems and machine learning overlap. <a href="https://github.com/RAZE0329/MistChain">MistChain</a> trains an IoT intrusion detector across fog nodes without sharing raw traffic, and writes every decision to a chain so anyone can check the server's work. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a> is a Hyperledger Fabric banking ledger, built one bone at a time.</p>
 
-<p align="justify">Currently building Continuum: a curriculum engine that maps course outcomes to programme outcomes, with role-scoped access and an audit trail behind every change.</p>
+<p align="justify">Currently building Continuum, quiet infrastructure for education: clean data models, strict access control and full traceability.</p>
 
 <p align="justify">My loop: sketch it → build it → attack it → fix it → write down why.</p>
 
