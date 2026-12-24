@@ -50,6 +50,9 @@ jobs:
             assets/pacman.svg
           # Pac-Man's own colours are written as names in his animation values
           sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#ffffff\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/pacman.svg
+          # the ghosts are embedded PNGs: grey them too
+          pip install -q pillow
+          python scripts/grey_pacman.py assets/pacman.svg
 
       - name: Commit if changed
         run: |
