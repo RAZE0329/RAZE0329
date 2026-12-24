@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Anshul Sharma, beside a rocket climbing toward a crescent moon" width="100%"/>
+</p>
+
+<h2 align="center">Hi, I'm Anshul</h2>
+
+<p align="center"><b>Security · Distributed Systems · Machine Learning</b></p>
+
+<p align="center">
+  <img src="assets/typing.svg" alt="Verifiable federated learning; ledgers anyone can audit; tools teachers want to open"/>
+</p>
+
+<h2 align="center">About Me</h2>
+
+<img src="assets/about.png" alt="A rocket launch streaking up into a starry sky" width="220" align="right"/>
+
+<p align="justify">I'm a student at Amity University Uttar Pradesh who can't leave a system alone until I know exactly who can break it and how I'd prove they didn't.</p>
+
+<p align="justify">Most of what I build sits where security, distributed systems and machine learning overlap. <a href="https://github.com/RAZE0329/MistChain">MistChain</a> trains an IoT intrusion detector across fog nodes without sharing raw traffic, and writes every decision to a chain so anyone can check the server's work. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a> is a Hyperledger Fabric banking ledger, built one bone at a time.</p>
+
+<p align="justify">Lately I'm building Continuum, a curriculum platform for teachers, which has taught me that the hardest part of software is the person on the other side of the screen.</p>
+
+<p align="justify">My loop: sketch it → build it → attack it → fix it → write down why.</p>
+
+<br clear="right"/>
+
+<h2 align="center">Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anshul-sharma-159b6b367/"><img src="assets/connect/linkedin.svg" alt="LinkedIn" height="28"/></a>
+  <a href="https://github.com/RAZE0329?tab=repositories"><img src="assets/connect/github.svg" alt="GitHub" height="28"/></a>
+  <a href="mailto:anshul.stoicbusiness@gmail.com"><img src="assets/connect/email.svg" alt="Email" height="28"/></a>
+</p>
+
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Python, Go, JavaScript, Solidity, HTML5, React, Node.js, PyTorch, scikit-learn, NumPy, pandas, LangChain, FastAPI, Ethereum, IPFS, Docker, CouchDB, Git, GitHub Actions, Linux" width="440"/>
+</p>
+
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats" height="150"/>
+  <img src="assets/streak.svg" alt="Contribution streak" height="150"/>
+</p>
+
+<h2 align="center">Activity Graph</h2>
+
+<p align="center">
+  <img src="assets/graph.svg" alt="Contribution graph, last 31 days" width="100%"/>
+</p>
+
+<h2 align="center">Commit Activity</h2>
+
+<p align="center">
+  <img src="assets/pacman.svg" alt="Pac-Man eating the contribution grid" width="100%"/>
+</p>
+
+<h2 align="center">Philosophy</h2>
+
+<p align="center"><i>"Don't trust. Verify."</i></p>
+
+<!-- stats.svg, streak.svg and graph.svg are drawn by scripts/build_cards.py; pacman.svg by abozanona/pacman-contribution-graph. Both run daily in .github/workflows/profile-cards.yml. -->

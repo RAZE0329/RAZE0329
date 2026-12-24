@@ -1,0 +1,55 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # daily, 06:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/build_cards.py, .github/workflows/profile-cards.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build stats, streak and graph cards
+        env:
+          # Add a PROFILE_TOKEN secret (classic PAT, read:user) to count private
+          # contributions too; without it the workflow's own token counts public ones.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/build_cards.py "${{ github.repository_owner }}"
+
+      - name: Build commit-activity Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Keep the dark-theme Pac-Man, recoloured in matte greys
+        run: |
+          cp dist/pacman-contribution-graph-dark.svg assets/pacman.svg
+          sed -i \
+            -e 's/#161b22/#161616/Ig' -e 's/#0e4429/#2b2b2b/Ig' -e 's/#006d32/#4a4a4a/Ig' \
+            -e 's/#26a641/#7a7a7a/Ig' -e 's/#39d353/#bdbdbd/Ig' -e 's/#0d1117/#111111/Ig' \
+            -e 's/#8b949e/#7a7a7a/Ig' -e 's/#ffffff/#5a5a5a/Ig' \
+            -e 's/#ffd33d/#e6e6e6/Ig' -e 's/#f1c40f/#e6e6e6/Ig' -e 's/#ffff00/#e6e6e6/Ig' \
+            assets/pacman.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/streak.svg assets/graph.svg assets/pacman.svg
+          git diff --cached --quiet || git commit -m "Refresh profile cards"
+          git push
