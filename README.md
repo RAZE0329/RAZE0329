@@ -16,9 +16,7 @@
 
 <p align="justify">I'm a student at Amity University Uttar Pradesh who can't leave a system alone until I know exactly who can break it and how I'd prove they didn't.</p>
 
-<p align="justify">Most of my work sits where blockchain, security and distributed ML meet. <a href="https://github.com/RAZE0329/MistChain">MistChain</a>, grown out of our team project BCFL-IDS, is a fog-node toolkit for federated intrusion detection: IoT devices train a botnet detector without sharing raw traffic, a trust gate with reputation and a trimmed mean keeps macro-F1 between 0.60 and 0.67 against ten poisoning attacks with 3 of 9 devices malicious (an undefended model falls as low as 0.001), and every verdict is written to a Solidity contract with updates pinned on IPFS, so anyone can recompute the server's decisions. Fog nodes gate against a cross-node median, and the server spot-checks the ones that lie.</p>
-
-<p align="justify"><a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a> is a two-org Hyperledger Fabric banking ledger with Go chaincode for time-locked escrow, purpose-bound transfers, account freezes and KYC, a full audit history, and private data collections that keep PII off the shared ledger.</p>
+<p align="justify">Most of my work sits where blockchain, security and distributed ML meet. <a href="https://github.com/RAZE0329/MistChain">MistChain</a>, verifiable federated learning at the edge: poisoning-resistant aggregation, on-chain audit and content-addressed model storage. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a>, a permissioned banking ledger: programmable money, private data and a complete audit trail.</p>
 
 <p align="justify">Currently building Continuum, quiet infrastructure for education: clean data models, strict access control and full traceability.</p>
 
