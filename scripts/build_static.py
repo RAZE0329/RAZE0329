@@ -118,10 +118,10 @@ def icon_path(slug):
 # ---------- connect badges
 def badges():
     LINKEDIN = 'M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z'
-    items = [('linkedin', 'LINKEDIN', LINKEDIN, '#1c1c1c', '#e6e6e6'),
-             ('leetcode', 'LEETCODE', icon_path('leetcode'), '#1c1c1c', '#e6e6e6'),
-             ('github', 'GITHUB', icon_path('github'), '#1c1c1c', '#e6e6e6'),
-             ('email', 'GMAIL', icon_path('gmail'), '#1c1c1c', '#e6e6e6')]
+    items = [('linkedin', 'LINKEDIN', LINKEDIN, '#1c1c1c', '#ffffff'),
+             ('leetcode', 'LEETCODE', icon_path('leetcode'), '#1c1c1c', '#ffffff'),
+             ('github', 'GITHUB', icon_path('github'), '#1c1c1c', '#ffffff'),
+             ('email', 'GMAIL', icon_path('gmail'), '#1c1c1c', '#ffffff')]
     for slug, label, d, bg, fg in items:
         w = 40 + len(label) * 9.2 + 12
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w:.0f}" height="28" viewBox="0 0 {w:.0f} 28" role="img" aria-label="{label.title()}">
@@ -159,7 +159,7 @@ def stack():
             x, y = x0 + i*(T+G), j*(T+G)
             title = re.search(r'<title>(.*?)</title>', (SI/f'{s}.svg').read_text()).group(1)
             out.append(f'<g class="t" style="animation-delay:{(j*7+i)*60}ms"><title>{title}</title><rect x="{x:.0f}" y="{y}" width="{T}" height="{T}" rx="12" fill="#1c1c1c"/>'
-                       f'<path transform="translate({x+14:.0f} {y+14}) scale(1.1667)" d="{icon_path(s)}" fill="#c8c8c8"/></g>')
+                       f'<path transform="translate({x+14:.0f} {y+14}) scale(1.1667)" d="{icon_path(s)}" fill="#ffffff"/></g>')
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Tech stack">
 <style>.t{{opacity:0;animation:in .5s ease-out forwards}}@keyframes in{{to{{opacity:1}}}}@media (prefers-reduced-motion:reduce){{.t{{opacity:1;animation:none}}}}</style>{''.join(out)}</svg>'''
     (OUT/'stack.svg').write_text(svg)

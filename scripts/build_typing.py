@@ -5,7 +5,7 @@ W, H, CW, FS = 640, 44, 13.2, 22
 SLOT, SHOW, STEP = 4.0, 3.6, 0.045          # seconds per line, visible time, per-character delay
 T = SLOT * len(lines)
 end = SHOW / T * 100
-css = [f"text{{font:400 {FS}px 'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fill:#bdbdbd}}",
+css = [f"text{{font:400 {FS}px 'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fill:#ffffff}}",
        f".l{{opacity:0;animation:l {T}s infinite both}}",
        f"@keyframes l{{0%{{opacity:0}}0.1%{{opacity:1}}{end:.2f}%{{opacity:1}}{end+0.1:.2f}%,100%{{opacity:0}}}}",
        f".c{{opacity:0;animation:c {T}s infinite both}}",

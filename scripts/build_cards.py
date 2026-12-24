@@ -37,8 +37,8 @@ SURFACE = "#1c1c1c"
 LINE = "#2a2a2a"
 BORDER = "#262626"
 MUTED = "#7a7a7a"
-FG = "#e6e6e6"
-ACCENT = "#a8a8a8"   # soft grey
+FG = "#ffffff"
+ACCENT = "#ffffff"   # bright white
 
 # ---------------------------------------------------------------- data
 

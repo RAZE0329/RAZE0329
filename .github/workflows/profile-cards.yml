@@ -44,12 +44,12 @@ jobs:
           cp dist/pacman-contribution-graph-dark.svg assets/pacman.svg
           sed -i \
             -e 's/#161b22/#161616/Ig' -e 's/#0e4429/#2b2b2b/Ig' -e 's/#006d32/#4a4a4a/Ig' \
-            -e 's/#26a641/#7a7a7a/Ig' -e 's/#39d353/#bdbdbd/Ig' -e 's/#0d1117/#111111/Ig' \
+            -e 's/#26a641/#8a8a8a/Ig' -e 's/#39d353/#ffffff/Ig' -e 's/#0d1117/#111111/Ig' \
             -e 's/#8b949e/#7a7a7a/Ig' -e 's/#ffffff/#5a5a5a/Ig' \
-            -e 's/#ffd33d/#e6e6e6/Ig' -e 's/#f1c40f/#e6e6e6/Ig' -e 's/#ffff00/#e6e6e6/Ig' \
+            -e 's/#ffd33d/#ffffff/Ig' -e 's/#f1c40f/#ffffff/Ig' -e 's/#ffff00/#ffffff/Ig' \
             assets/pacman.svg
           # Pac-Man's own colours are written as names in his animation values
-          sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#e6e6e6\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/pacman.svg
+          sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#ffffff\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/pacman.svg
 
       - name: Commit if changed
         run: |
