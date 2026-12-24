@@ -16,7 +16,7 @@
 
 <p align="justify">I'm a student at Amity University Uttar Pradesh who can't leave a system alone until I know exactly who can break it and how I'd prove they didn't.</p>
 
-<p align="justify">Most of my work sits where blockchain, security and distributed ML meet. <a href="https://github.com/RAZE0329/MistChain">MistChain</a>, verifiable federated learning at the edge: poisoning-resistant aggregation, on-chain audit and content-addressed model storage. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a>, a permissioned banking ledger on Hyperledger Fabric: programmable money with time-locks and purpose-bound transfers, signed transactions, private data, state-replay recovery and a complete audit trail.</p>
+<p align="justify">Most of my work sits where blockchain, security and distributed ML meet. <a href="https://github.com/RAZE0329/MistChain">MistChain</a>, verifiable federated learning at the edge: poisoning-resistant aggregation, on-chain audit and content-addressed model storage. <a href="https://github.com/RAZE0329/PSB-Chain">PSB-Chain</a>, a permissioned settlement layer for banking on Hyperledger Fabric: programmable money as chaincode, multi-org endorsement, PII sealed in private data collections, and a ledger that can be wiped and replayed back to a verified state.</p>
 
 <p align="justify">Currently building Continuum, quiet infrastructure for education: clean data models, strict access control and full traceability.</p>
 
