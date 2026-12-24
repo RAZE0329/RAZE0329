@@ -54,11 +54,11 @@
 <h2 align="center">Commit Activity</h2>
 
 <p align="center">
-  <img src="assets/pacman.svg" alt="Pac-Man eating the contribution grid" width="100%"/>
+  <img src="assets/commit-activity.svg" alt="Pac-Man eating the contribution grid" width="100%"/>
 </p>
 
 <h2 align="center">Philosophy</h2>
 
 <p align="center"><i>"You're not chosen until you've done the work."</i></p>
 
-<!-- stats.svg, streak.svg and graph.svg are drawn by scripts/build_cards.py; pacman.svg by abozanona/pacman-contribution-graph. Both run daily in .github/workflows/profile-cards.yml. -->
+<!-- stats.svg, streak.svg and graph.svg are drawn by scripts/build_cards.py; commit-activity.svg by abozanona/pacman-contribution-graph. Both run daily in .github/workflows/profile-cards.yml. -->

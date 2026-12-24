@@ -41,20 +41,20 @@ jobs:
 
       - name: Keep the dark-theme Pac-Man, recoloured in matte greys
         run: |
-          cp dist/pacman-contribution-graph-dark.svg assets/pacman.svg
+          cp dist/pacman-contribution-graph-dark.svg assets/commit-activity.svg
           sed -i \
-            -e 's/#161b22/#161616/Ig' -e 's/#0e4429/#9e9e9e/Ig' -e 's/#006d32/#c4c4c4/Ig' \
-            -e 's/#26a641/#e2e2e2/Ig' -e 's/#39d353/#ffffff/Ig' -e 's/#0d1117/#111111/Ig' \
+            -e 's/#161b22/#161616/Ig' -e 's/#0e4429/#d6d6d6/Ig' -e 's/#006d32/#e6e6e6/Ig' \
+            -e 's/#26a641/#f3f3f3/Ig' -e 's/#39d353/#ffffff/Ig' -e 's/#0d1117/#111111/Ig' \
             -e 's/#8b949e/#7a7a7a/Ig' -e 's/#ffffff/#5a5a5a/Ig' \
             -e 's/#ffd33d/#ffffff/Ig' -e 's/#f1c40f/#ffffff/Ig' -e 's/#ffff00/#ffffff/Ig' \
-            assets/pacman.svg
+            assets/commit-activity.svg
           # Pac-Man's own colours are written as names in his animation values
-          sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#ffffff\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/pacman.svg
+          sed -i -E -e ':a' -e 's/([";=])yellow([;"])/\1#ffffff\2/' -e 's/([";=])red([;"])/\1#7a7a7a\2/' -e 'ta' assets/commit-activity.svg
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/streak.svg assets/graph.svg assets/pacman.svg
+          git add assets/stats.svg assets/streak.svg assets/graph.svg assets/commit-activity.svg
           git diff --cached --quiet || git commit -m "Refresh profile cards"
           git push
