@@ -2,7 +2,7 @@ name: Refresh profile cards
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # daily, 06:00 IST
+    - cron: "17 */3 * * *"   # every 3 hours
   workflow_dispatch:
   push:
     branches: [main]
